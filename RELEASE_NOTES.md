@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.07 (12) — 2026-11-15
+- Car key keeps dropping? New card at the bottom of the main screen: one "Allow" button and the phone stops putting Mi Auto to sleep, so the Bluetooth key works without the app open. / Ключ машини відвалюється? Нова картка внизу головного екрана: одна кнопка «Дозволити» — і телефон більше не присипляє Mi Auto, тож Bluetooth-ключ працює й без відкритої програми.
+- About 380 new labels: vehicle transfer, accounts and access, car control buttons and messages, parking, Sentry mode, maintenance plan, service booking, Plug & Charge. / Близько 380 нових написів: передача авто, акаунти й доступ, кнопки й повідомлення керування авто, паркування, вартовий режим, план ТО, запис на сервіс, «Вставив і заряджай».
+
 ## 1.06 (11) — 2026-11-13
 - Input fields stay visible: what you type (e.g. a phone number) is no longer covered by a translation. / Поля вводу не закриваються перекладом: введене (наприклад, номер телефону) видно.
 
