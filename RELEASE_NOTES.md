@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.10 (15) — 2026-12-01
+- Shop: the Service info and product options sheets are no longer covered by page labels (regression in 1.09); cart, checkout, address form with field hints and payment translated by hand. / Магазин: вікна «Опис сервісу» й вибору товару знову не перекривають написи сторінки (помилка 1.09); кошик, оформлення замовлення, форму адреси з підказками в полях і оплату перекладено вручну.
+- Long texts are cut with "…" inside their block instead of covering headings. / Довгі тексти обрізаються «…» у своєму блоці й не налазять на заголовки.
+- Fullscreen videos: page labels stay off the frame; subtitles are read and their translation is shown rotated with the video. / Відео на весь екран: написи сторінки не лізуть на кадр; субтитри читаються, а переклад показується повернутим разом з відео.
+
 ## 1.09 (14) — 2026-12-01
 - Shop: the product options sheet is no longer covered by labels of the page behind it; about 300 product names, colors, variants and descriptions translated by hand; prices shown as "from ¥N". / Магазин: вікно вибору товару більше не перекривають написи сторінки під ним; близько 300 назв товарів, кольорів, варіантів і описів перекладено вручну; ціни — «від ¥N».
 - Owner's guide: titles of all 89 instruction videos and about 800 subtitle lines translated by hand. / Довідник власника: назви всіх 89 відео-інструкцій і близько 800 рядків субтитрів перекладено вручну.
