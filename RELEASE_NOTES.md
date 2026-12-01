@@ -1,5 +1,12 @@
 # Release notes
 
+## 1.09 (14) — 2026-12-01
+- Shop: the product options sheet is no longer covered by labels of the page behind it; about 300 product names, colors, variants and descriptions translated by hand; prices shown as "from ¥N". / Магазин: вікно вибору товару більше не перекривають написи сторінки під ним; близько 300 назв товарів, кольорів, варіантів і описів перекладено вручну; ціни — «від ¥N».
+- Owner's guide: titles of all 89 instruction videos and about 800 subtitle lines translated by hand. / Довідник власника: назви всіх 89 відео-інструкцій і близько 800 рядків субтитрів перекладено вручну.
+- Videos: burned-in Chinese subtitles in Feed videos, the owner's guide and shop product videos are translated while you watch; the last phrases stay on screen so you can finish reading. No new permissions. / Відео: вбудовані китайські субтитри у «Стрічці», довіднику й відео товарів перекладаються під час перегляду; останні фрази лишаються на екрані, щоб устигнути дочитати. Без нових дозволів.
+- Services: stuck plates removed, the auto-sliding banner is re-read for each slide, banner and guide labels translated. / «Сервіси»: прибрано залиплі плашки, банер-карусель перечитується на кожному слайді, перекладено банери й довідник.
+- Text misread by recognition (one wrong character) now still finds the hand translation. / Текст, розпізнаний з помилкою в знак, тепер теж знаходить ручний переклад.
+
 ## 1.08 (13) — 2026-11-25
 - Car key card, second step: if the key still drops, it checks that Mi Auto has location "Always" — Android needs it to let Mi Auto find the car over Bluetooth in the background. / Картка ключа, другий крок: якщо ключ усе одно відвалюється, перевіряє геолокацію Mi Auto «Завжди» — без неї Android не дає Mi Auto шукати машину по Bluetooth у фоні.
 - "VIN" label on the Auto page is translated. / На сторінці «Авто» перекладено напис VIN.
