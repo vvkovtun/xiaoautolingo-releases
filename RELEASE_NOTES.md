@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.11 (16) — 2026-12-01
+- Checkout: the region picker and coupons sheet are no longer covered by page labels; invoice sheet translated. / Оформлення замовлення: вибір регіону й вікно купонів більше не перекриваються написами сторінки; перекладено вікно чека.
+- Province, district and street names are written by sound ("Haidian District") instead of translated word by word. / Назви провінцій, районів і вулиць пишуться за звучанням («район Хайдянь»), а не перекладаються словами.
+- Address suggestions no longer overlap; field hints disappear while typing. / Підказки адрес не налазять одна на одну; підказки в полях зникають під час введення.
+
 ## 1.10 (15) — 2026-12-01
 - Shop: the Service info and product options sheets are no longer covered by page labels (regression in 1.09); cart, checkout, address form with field hints and payment translated by hand. / Магазин: вікна «Опис сервісу» й вибору товару знову не перекривають написи сторінки (помилка 1.09); кошик, оформлення замовлення, форму адреси з підказками в полях і оплату перекладено вручну.
 - Long texts are cut with "…" inside their block instead of covering headings. / Довгі тексти обрізаються «…» у своєму блоці й не налазять на заголовки.
