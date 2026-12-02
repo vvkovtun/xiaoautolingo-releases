@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.12 (17) — 2026-12-02
+- Fullscreen videos: page labels no longer cover the frame (regression in 1.11); the subtitle translation sits neatly next to the original line. / Відео на весь екран: написи сторінки більше не закривають кадр (помилка 1.11); переклад субтитрів акуратно поруч з оригінальним рядком.
+- Owner's guide: titles and descriptions of all videos in the list translated by hand. / Довідник власника: назви й описи всіх відео в списку перекладено вручну.
+
 ## 1.11 (16) — 2026-12-01
 - Checkout: the region picker and coupons sheet are no longer covered by page labels; invoice sheet translated. / Оформлення замовлення: вибір регіону й вікно купонів більше не перекриваються написами сторінки; перекладено вікно чека.
 - Province, district and street names are written by sound ("Haidian District") instead of translated word by word. / Назви провінцій, районів і вулиць пишуться за звучанням («район Хайдянь»), а не перекладаються словами.
