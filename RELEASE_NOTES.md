@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.13 (18) — 2026-12-02
+- Shop: every product in all five tabs translated by hand, including colors, sizes, bundles and variant names. / Магазин: усі товари в п'яти вкладках перекладено вручну, разом з кольорами, розмірами, комплектами й назвами варіантів.
+- Labels on product pages no longer stay black on a light background after the page opens. / Плашки на сторінках товарів більше не лишаються чорними на світлому фоні після відкриття сторінки.
+
 ## 1.12 (17) — 2026-12-02
 - Fullscreen videos: page labels no longer cover the frame (regression in 1.11); the subtitle translation sits neatly next to the original line. / Відео на весь екран: написи сторінки більше не закривають кадр (помилка 1.11); переклад субтитрів акуратно поруч з оригінальним рядком.
 - Owner's guide: titles and descriptions of all videos in the list translated by hand. / Довідник власника: назви й описи всіх відео в списку перекладено вручну.
